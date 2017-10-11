@@ -1,0 +1,1 @@
+Visit [flatpak.org](http://flatpak.org/) for information on getting started, developer documentation and details of available applications and runtimes.
