@@ -51,7 +51,7 @@ The current default sandbox of Flatpak setup is:
    * XDG_DATA_DIRS=/app/share:/usr/share
    * XDG_RUNTIME_DIR=/run/user/$pid
 
-There is also a dbus-activated service (flatpak-session-helper) in the user session (outside the sandbox) which
+There is also a dbus-activated service (**flatpak-session-helper**) in the user session (outside the sandbox) which
 monitors /etc/resolv.conf and /etc/localtime and copies them to /run/user/$uid/flatpak-monitor/ every time they
 change. If this directory is mounted into the sandbox, system setting changes are propagated to the app.
 
