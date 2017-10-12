@@ -16,4 +16,4 @@ More complicated extension points can accept multiple extensions that are mounte
     directory=lib/extensions/gstreamer-1.0
     subdirectories=true
 
-Here, the `subdirectories=true` key means that an extension with the `org.freedesktop.Platform.GStreamer.mp3` ID would be mounted within `/usr/lib/extensions/gstreamer-1.0/mp3` in the sandbox. This is how the `org.freedesktop.Platform` knows where to look for GStreamer plugins.
+Here, the `subdirectories=true` key means that an extension with the **`org.freedesktop.Platform.GStreamer.mp3` ID would be mounted within `/usr/lib/extensions/gstreamer-1.0/mp3`** in the sandbox. This is how the `org.freedesktop.Platform` knows where to look for GStreamer plugins.
